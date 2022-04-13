@@ -1,7 +1,7 @@
 Welcome to the recipe book! Find all recipes added by the mod here.  
   
   
-Crafting recipes for the Steel Block, Ingot, and Nugget are the same as other metals.  
+Crafting recipes for the Steel Block, Ingot, and Nugget, as well as the tools, are the same as other metals.  
   
 Recipe for the Alloy Blaster:  
 ![image](https://user-images.githubusercontent.com/90773155/163072499-17f95d02-00d3-4976-8e0b-6e2f11fff6c3.png)  
